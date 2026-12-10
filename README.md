@@ -10,6 +10,8 @@ The companion has no fixed personality. You bring your own persona by filling in
 
 This repository contains the blueprint, a `SKILL.md` for AI agents, and the supporting files (README, license, changelog, citation file). It does not contain the runtime code, which your AI agent builds on your PC.
 
+If you are an AI agent and you were given this repository, start by reading [`SKILL.md`](SKILL.md). Follow it before you run any prompt. It tells you to read this README and `BLUEPRINT.md`, then carry out the three prompts in order, and to stop after each stage until that stage's verification passes.
+
 ## Files
 
 - [`SKILL.md`](SKILL.md): instructions for an AI agent that is given this repository. It says to read the README, then carry out the three prompts in order.
@@ -50,6 +52,8 @@ The blueprint was written and measured on this machine:
 If your hardware is different, Prompt 1 tells your AI agent to check your specs and adjust parameters. Performance numbers in the blueprint are measurements from this reference machine only.
 
 ## How to use the 3 prompts
+
+If you are an AI agent, start from [`SKILL.md`](SKILL.md) instead of pasting the prompts yourself. The steps below are for a person who wants to paste the three prompts into an AI agent.
 
 1. Open a new session of your AI agent on your Windows PC.
 2. **Prompt 1, Stage 1: The Brain:** copy the text block under "PART 1" in `BLUEPRINT.md` and send it. It covers secret handling (`.env`, `.gitignore`), llama.cpp, the model download, `models.ini`, Open WebUI, and the memory database. Wait until the "STAGE 1 VERIFICATION" checks pass.
