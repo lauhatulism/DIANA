@@ -12,6 +12,7 @@ All notable changes to this blueprint are listed here. The history before the fi
 - `README.md`: the first risk bullet is split into "Model choice" and "Model plus shell plus automation". No warning text was removed.
 
 ### Added
+- `SKILL.md`: instructions for an AI agent that is given this repository.
 - `CHANGELOG.md`, `CITATION.cff`, and `.gitignore`.
 - `README.md`: an author's note, in the same style as the one in the ARDAN repository.
 - `BLUEPRINT.md`: the Telegram command `/kondisi` is renamed to `/condition`.

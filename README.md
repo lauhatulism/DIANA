@@ -8,10 +8,11 @@ The blueprint is three prompts. You paste them, one after another, into a fresh 
 
 The companion has no fixed personality. You bring your own persona by filling in `prompts\persona-template.md`. The default companion name is "Diana", and you can change it through `.env`. Some file and database names in the prompts, such as `diana_state.db`, also keep the name "Diana".
 
-This repository contains only the blueprint and its supporting files (README, license, changelog, citation file). It does not contain the runtime code, which your AI agent builds on your PC.
+This repository contains the blueprint, a `SKILL.md` for AI agents, and the supporting files (README, license, changelog, citation file). It does not contain the runtime code, which your AI agent builds on your PC.
 
 ## Files
 
+- [`SKILL.md`](SKILL.md): instructions for an AI agent that is given this repository. It says to read the README, then carry out the three prompts in order.
 - [`BLUEPRINT.md`](BLUEPRINT.md): the three prompts (English), version v1.4.0.
 - [`LICENSE`](LICENSE): MIT.
 - [`CHANGELOG.md`](CHANGELOG.md): version history.
