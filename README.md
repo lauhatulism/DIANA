@@ -1,6 +1,6 @@
-# Assistant Companion Local LLM
+# DIANA
 
-Assistant Companion Local LLM is a prompt blueprint, written in English, for building a local AI companion on Windows with the help of an AI coding or computer agent. It is agent-agnostic: any AI agent that can run shell commands and edit files on Windows can follow it.
+**D**igital **I**ntelegence **A**ssistant and **N**urturer **A**lly is a prompt blueprint, written in English, for building a local AI companion on Windows with the help of an AI coding or computer agent. It is agent-agnostic: any AI agent that can run shell commands and edit files on Windows can follow it.
 
 > **Author's note:** This isn't a perfect blueprint, nor some complete, detailed "Pro Max" whatever, but it will help you and ease your pain. I mean it. I really do. Just, you know... don't blame me. I'm just selling the knife. That's it.
 

@@ -5,6 +5,7 @@ All notable changes to this blueprint are listed here. The history before the fi
 ## [1.4.0] - 2026-12-10
 
 ### Changed
+- Project renamed to "DIANA". The explanation under the title now reads "Digital Intelegence Assistant and Nurturer Ally".
 - Project renamed to "Assistant Companion Local LLM".
 - Writing pass on `README.md` and `BLUEPRINT.md`: grammar, shorter sentences, consistent stage names ("Stage 1: The Brain", "Stage 2: The Hands", "Stage 3: Eyes and Senses"), no stray Markdown emphasis. No model name, number, parameter, flag, or path was changed in that pass.
 - `README.md`: "Versions and links" now reports which details were checked on 10 December 2026 and which were not.

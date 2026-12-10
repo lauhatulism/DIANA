@@ -1,4 +1,4 @@
-# Assistant Companion Local LLM: Master Blueprint Prompts
+# DIANA: Master Blueprint Prompts
 
 > - **Blueprint version:** `v1.4.0`, 10 December 2026.
 > - **Measured reference hardware:** Windows 11, NVIDIA RTX 5060 Ti (16 GB VRAM), 16 GB system RAM, NVMe SSD.
