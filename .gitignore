@@ -1,0 +1,48 @@
+# Secrets and local configuration (this repository holds no secrets, keep it that way)
+.env
+.env.*
+!.env.example
+.telegram.env
+.webui_secret_key
+
+# Local model files, databases, and runtime data
+*.gguf
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+open-webui-data/
+open-webui-venv/
+llama-cpp/
+chrome-agent-profile/
+agent_workspace/learning_memory/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local agent state
+.claude/
+
+# Dependencies and virtualenvs
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Backups, temp files, and logs
+*.bak
+*.tmp
+*.log
+.cache/
+tmp/
+temp/
